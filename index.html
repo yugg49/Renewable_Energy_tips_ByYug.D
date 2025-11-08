@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Renewable Energy Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Renewable Energy Co.</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div>
+            <h1>Powering the Future with Renewable Energy</h1>
+            <p>Discover sustainable solutions for solar, wind, and hydro power. Let's build a greener world together!</p>
+            <a href="#contact" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Renewable Energy Co. is dedicated to providing clean, sustainable energy solutions. We believe in harnessing the power of nature to reduce our carbon footprint and create a better future for everyone. From solar panels to wind turbines, we're here to help you go green.</p>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" aria-label="Renewable energy statistics">
+        <div class="stat">
+            <strong>29%</strong>
+            <span>Global Renewable Share</span>
+        </div>
+        <div class="stat">
+            <strong>12M+</strong>
+            <span>Jobs Created</span>
+        </div>
+        <div class="stat">
+            <strong>2.4GT</strong>
+            <span>CO<sub>2</sub> Reduced Annually</span>
+        </div>
+        <div class="stat">
+            <strong>$500B</strong>
+            <span>Annual Investment</span>
+        </div>
+    </section>
+
+    <!-- Renewable Energy Sources Section -->
+    <section class="energy-sources" aria-label="Renewable energy sources">
+        <h2>Renewable Energy Sources</h2>
+        <p class="description">Explore the diverse range of clean energy technologies powering our sustainable future</p>
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon solar" aria-hidden="true">☀️</div>
+                <h3>Solar Power</h3>
+                <p>Harness the sun's energy through photovoltaic panels and concentrated solar systems.</p>
+                <p class="highlight">2,800 GW Capacity</p>
+            </div>
+            <div class="card">
+                <div class="card-icon wind" aria-hidden="true">🌬️</div>
+                <h3>Wind Energy</h3>
+                <p>Convert kinetic wind energy into electricity using onshore and offshore turbines.</p>
+                <p class="highlight">840+ GW Capacity</p>
+            </div>
+            <div class="card">
+                <div class="card-icon hydro" aria-hidden="true">💧</div>
+                <h3>Hydropower</h3>
+                <p>Generate clean electricity from flowing water in rivers, dams, and tidal systems.</p>
+                <p class="highlight">1300 GW Capacity</p>
+            </div>
+            <div class="card">
+                <div class="card-icon geo" aria-hidden="true">⚡</div>
+                <h3>Geothermal</h3>
+                <p>Tap into Earth's internal heat for reliable, constant renewable energy production.</p>
+                <p class="highlight">14 GW Capacity</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service">
+                <img
+                    src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                    alt="Solar Panels"
+                />
+                <h3>Solar Energy</h3>
+                <p>Install solar panels to generate electricity from the sun.</p>
+            </div>
+            <div class="service">
+                <img
+                    src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                    alt="Wind Turbines"
+                />
+                <h3>Wind Energy</h3>
+                <p>Harness wind power with our turbine installations.</p>
+            </div>
+            <div class="service">
+                <img
+                    src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                    alt="Hydro Power"
+                />
+                <h3>Hydro Energy</h3>
+                <p>Utilize water flow for clean, renewable electricity.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Your Email" required />
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2023 Renewable Energy Co. All rights reserved. |
+            <a href="#hero" style="color: white;">Back to Top</a>
+        </p>
+    </footer>
+
+    <script>
+        // Simple hamburger menu toggle
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Basic form handling (just an alert for now)
+        function handleSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            alert(
+                `Thank you, ${name}! We'll get back to you at ${email}. Your message: ${message}`
+            );
+            // In a real site, you'd send this to a server
+        }
+    </script>
+</body>
+</html>
